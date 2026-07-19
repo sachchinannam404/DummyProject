@@ -1,0 +1,12 @@
+body { margin: 0; background: #f4f7fb; }
+.app-shell { min-height: 100vh; }
+.sidebar { background: linear-gradient(180deg, #14213d 0%, #0b1324 100%); }
+.brand { color: #fff; display: flex; gap: 12px; align-items: center; padding: 24px; font-weight: 800; font-size: 18px; }
+.topbar { height: auto; padding: 20px 28px; background: #fff; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(16, 24, 40, 0.06); }
+.topbar h3 { margin: 0; }
+.content { padding: 24px; }
+.stats-row, .workspace-tabs, .timeline-card { margin-top: 20px; }
+.program-card { min-height: 250px; border: 1px solid #e8eef8; box-shadow: 0 12px 28px rgba(37, 87, 214, 0.08); }
+.ant-card { border-radius: 18px; }
+.ant-table-wrapper { overflow-x: auto; }
+@media (max-width: 900px) { .topbar { align-items: flex-start; flex-direction: column; gap: 16px; } .sidebar { display: none; } }
